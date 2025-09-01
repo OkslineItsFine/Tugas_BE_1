@@ -1,0 +1,86 @@
+body { 
+    font-family: Arial, sans-serif; 
+    margin: 0; 
+    padding: 0; 
+    background: #f9f9f9;
+}
+header { 
+    background: #031830; 
+    color: white; 
+    padding: 15px; 
+    text-align: center; 
+}
+nav a {
+  position: relative;
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  padding: 8px 12px;
+  transition: color 0.3s ease;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: 0;
+  background: #0ff;
+  transition: width 0.3s ease;
+}
+
+nav a:hover {
+  color: #0ff;
+  text-shadow: 0 0 5px #0ff, 0 0 15px #0ff;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+main { 
+    padding: 20px; 
+    min-height: 300px; 
+    background: white; 
+}
+footer { 
+    background: #031830; 
+    color: white; 
+    text-align: center; 
+    padding: 10px; 
+    margin-top: 20px; 
+}
+form { 
+    max-width: 400px; 
+    margin: auto; 
+}
+input, textarea { 
+    width: 100%; 
+    padding: 8px; 
+    margin: 5px 0; 
+    border: 1px solid #ccc; 
+    border-radius: 5px; 
+}
+button {
+  background: black;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  color: #0ff;
+  box-shadow: 0 0 10px #0ff, 0 0 20px #0ff, 0 0 40px #0ff;
+}
+h2 {
+    text-align: center;
+    font-size: 35px;
+}
+p {
+    text-align: center;
+    font-size: 15px;
+}
